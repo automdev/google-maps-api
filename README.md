@@ -52,8 +52,11 @@ Search Google Maps via API and retrieve structured place results (address, websi
 |---|---|---|---|---|
 | `query` | query | string | ✅ | Search query for Google Maps (e.g. business type, brand, or place name). |
 | `page` | query | number | — | Page number for pagination (1 = first page). |
-| `hl` | query | string | — | Language to use (two-letter language code, e.g. `en`, `fr`). |
-| `gl` | query | string | — | Country to use (two-letter country code, e.g. `us`, `fr`). |
+| `google_domain` | query | string | — | Google domain to use for the search. Defaults to `google.com`. |
+| `gl` | query | string | — | Country to use for the Google search. Two-letter country code (e.g. `us` for the United States, `uk` for United Kingdom, or `fr` for France). |
+| `hl` | query | string | — | Language to use for the Google search. Two or three-letter language code (e.g. `en`, `es`, `fr`), optionally followed by a region code (e.g. `en-gb`, `es-419`). |
+| `cr` | query | string | — | Limit results to one or more countries. Use `country{XX}` with `\|` as delimiter (e.g. `countryFR\|countryDE`). |
+| `lr` | query | string | — | Limit results to one or more languages. Use `lang_{xx}` with `\|` as delimiter (e.g. `lang_fr\|lang_de`). |
 | `ll` | query | string | — | Map center / geo hint in Google format (e.g. `@43.5131985,1.4600501,60m`). Helps focus results around a coordinate and zoom radius. |
 
 ### Python example
