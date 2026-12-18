@@ -88,9 +88,9 @@ print(data)
 ```typescript
 type GoogleMapsApi = {
   fid?: string;
-  lat?: unknown;
-  long?: unknown;
-  title?: unknown;
+  lat?: number;
+  long?: number;
+  title?: string;
   address?: string;
   website?: string;
   phone_number?: string;
@@ -116,12 +116,21 @@ Example response from the API reference, abridged.
 ```json
 [
   {
-    "fid": "0x12aebf2675445053:0xff6b4af3e0c18407",
-    "lat": null,
-    "long": null,
-    "title": null,
-    "address": "Le 153 Bar & Cocktails, 153 Rue Saint-Martin, 75003 Paris",
-    "website": "https://www.le153.com/",
+    "fid": "0x47e66e1cfb04a1fd:0x61bc8fc3aeb4417",
+    "lat": 48.8589099,
+    "long": 2.353482,
+    "title": "Le Raidd Bar",
+    "address": "23 Rue du Temple, 75004 Paris",
+    "website": "https://raiddbar.com/",
+    "phone_number": "example"
+  },
+  {
+    "fid": "0x47e66e1c5900e119:0xeb1b29b9cd92b648",
+    "lat": 48.8591779,
+    "long": 2.3499474,
+    "title": "Les Piétons",
+    "address": "8 Rue des Lombards, 75004 Paris",
+    "website": "https://lespietons.com/",
     "phone_number": "example"
   }
 ]
